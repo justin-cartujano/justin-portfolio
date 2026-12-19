@@ -84,11 +84,16 @@
 
       if (bad) { bad.focus(); return; }
 
-      /* Swap this for your real endpoint, e.g.
-         fetch('https://your-crm/webhook', { method:'POST', body:new FormData(form) }) */
-      form.classList.add('is-done');
-      form.closest('.card').querySelector('.card__head').style.display = 'none';
-      form.parentNode.querySelector('.formdone').scrollIntoView({block:'center', behavior:'smooth'});
+      /* Demo funnel: like a GHL opt-in step, the lead goes on to the payment page.
+         Details travel in sessionStorage (this tab only), never in the URL. */
+      try {
+        sessionStorage.setItem('uj-lead', JSON.stringify({
+          name: form.elements['name'].value.trim(),
+          email: form.elements['email'].value.trim(),
+          phone: form.elements['phone'].value.trim()
+        }));
+      } catch (err) {}
+      window.location.href = 'payment/';
     });
 
     form.querySelectorAll('input').forEach(function(el){

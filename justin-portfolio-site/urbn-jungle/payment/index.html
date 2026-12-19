@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urbn Jungle Fitness | Payment</title>
+<meta name="description" content="Secure your 5 sessions for $5 at Urbn Jungle Fitness Novaliches. Concept checkout page.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../assets/img/icon-512.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="stylesheet" href="../assets/css/checkout.css">
+</head>
+<body>
+
+<a href="#order" class="sr">Skip to the order form</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="topbar is-stuck" id="topbar">
+  <div class="concept-bar"><b>Concept redesign</b><span class="cb-long"> by Justin Cartujano. Not the official Urbn Jungle Fitness website. No payment is taken.</span><span class="cb-short"> · Demo, no payment taken</span></div>
+  <div class="wrap topbar__in">
+    <a class="brand" href="../" aria-label="Urbn Jungle Fitness home">
+      <img src="../assets/img/logo.png" width="464" height="161" alt="Urbn Jungle Fitness">
+    </a>
+    <a class="btn btn--sm btn--caps" href="#order">Secure Your Spot</a>
+  </div>
+</header>
+
+<!-- ===================== CHECKOUT ===================== -->
+<main class="co" id="top">
+  <div class="wrap co__grid">
+
+    <!-- offer -->
+    <section class="panel offer" aria-labelledby="offer-title">
+      <p class="eyebrow">Limited time only</p>
+      <h1 id="offer-title">Secure your 5 sessions for <span class="hl">$5</span> at Urbn Jungle Fitness</h1>
+      <p class="offer__price"><b>5 sessions, one payment of $5.</b> That's $1 a session.</p>
+      <p class="offer__terms">No lock-in contract.</p>
+
+      <ul class="offer__list">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>50 minute sessions, coached by certified trainers</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Open 24 hours, so you can train before work, after work or late at night</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Beginners welcome: a coach walks you through the floor on your first visit</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Rated 4.7 out of 5 on Google from 18 reviews</li>
+      </ul>
+
+      <div class="paylogos" aria-label="Accepted payment methods">
+        <span class="v">VISA</span>
+        <span class="mc"><span><i></i><i></i></span></span>
+        <span class="ax">AMEX</span>
+        <span>Discover</span>
+        <span>Apple Pay</span>
+        <span>Google Pay</span>
+      </div>
+
+      <p class="offer__help">If you have any questions, get in touch at <a href="mailto:urbnjunglefitness@gmail.com">urbnjunglefitness@gmail.com</a> or call <a href="tel:+639171492910">0917 149 2910</a>.<br>2nd Floor, 753 Quirino Highway, Novaliches, Quezon City.</p>
+    </section>
+
+    <!-- order form -->
+    <section class="panel order" id="order" aria-labelledby="order-title">
+      <div class="order__head">
+        <h2 id="order-title">Please fill out the form below<br>to grab this limited-time offer:</h2>
+      </div>
+
+      <form id="orderForm" novalidate>
+        <div class="field">
+          <label class="lbl" for="o-name">Full Name <em>*</em></label>
+          <input id="o-name" name="name" type="text" autocomplete="name" placeholder="Full Name..." required>
+        </div>
+        <div class="field">
+          <label class="lbl" for="o-email">Email <em>*</em></label>
+          <input id="o-email" name="email" type="email" autocomplete="email" placeholder="Email Address..." required>
+        </div>
+        <div class="field">
+          <label class="lbl" for="o-phone">Phone</label>
+          <div class="phone">
+            <span class="phone__cc" aria-hidden="true">PH +63</span>
+            <input id="o-phone" name="phone" type="tel" autocomplete="tel" placeholder="9XX XXX XXXX">
+          </div>
+        </div>
+
+        <!-- order breakdown -->
+        <div class="line">
+          <span class="line__tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="line__name"><b>5 Sessions for $5</b><small>One-time payment</small></span>
+          <span class="line__qty" aria-label="Quantity 1">1</span>
+          <span class="line__amt">$5.00</span>
+        </div>
+        <ul class="sum">
+          <li><span>Subtotal</span><b>$5.00</b></li>
+          <li class="total"><span>Total due today</span><b>$5.00</b></li>
+        </ul>
+
+        <!-- payment -->
+        <p class="pay__title">Payment details</p>
+        <div class="demo" role="note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+          <span><b>Demo checkout.</b> No payment is taken and nothing typed here is sent anywhere. Please don't enter real card details. <button type="button" id="testCard">Fill a test card</button></span>
+        </div>
+
+        <div class="pay" id="pay">
+          <div class="tabs" role="tablist" aria-label="Payment method">
+            <button class="tab" type="button" role="tab" aria-selected="true" data-tab="card">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Card
+            </button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="gpay">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 12h-9"/></svg>Google Pay
+            </button>
+          </div>
+
+          <p class="gpay">In the live checkout, Google Pay opens here. In this demo, choose Card.</p>
+
+          <div class="cardf">
+            <div class="field cardnum">
+              <label class="lbl" for="c-num">Card number</label>
+              <input id="c-num" type="text" inputmode="numeric" autocomplete="off" placeholder="1234 1234 1234 1234" maxlength="19">
+              <span class="brands" aria-hidden="true"><span class="b1">VISA</span><span class="b2">MC</span><span class="b3">AMEX</span></span>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label class="lbl" for="c-exp">Expiration date</label>
+                <input id="c-exp" type="text" inputmode="numeric" autocomplete="off" placeholder="MM / YY" maxlength="7">
+              </div>
+              <div class="field">
+                <label class="lbl" for="c-cvc">Security code</label>
+                <input id="c-cvc" type="text" inputmode="numeric" autocomplete="off" placeholder="CVC" maxlength="4">
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="lbl" for="c-country">Country</label>
+            <select id="c-country">
+              <option selected>Philippines</option>
+              <option>Australia</option>
+              <option>Singapore</option>
+              <option>United Arab Emirates</option>
+              <option>United Kingdom</option>
+              <option>United States</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn--block btn--lg btn--caps place" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          <span>Place Secure Order</span>
+        </button>
+        <p class="fine">Make a one-time payment of $5 to secure your 5 sessions.</p>
+      </form>
+    </section>
+
+  </div>
+</main>
+
+<!-- ===================== WHY ===================== -->
+<section class="why sect">
+  <div class="wrap">
+    <div class="why__head">
+      <p class="eyebrow" style="justify-content:center">What sets us apart</p>
+      <h2>Why choose Urbn Jungle?</h2>
+    </div>
+
+    <div class="cards3">
+      <article class="ncard">
+        <p class="ncard__n">01</p>
+        <h3>Expert trainers</h3>
+        <p>Certified coaches guiding every step. They'll build your strength, improve your health and keep you on track, without the pressure or intimidation of a typical gym.</p>
+      </article>
+      <article class="ncard">
+        <p class="ncard__n">02</p>
+        <h3>Never get bored again</h3>
+        <p>50 minute workouts, from cardio and strength to core stability and boxing. No two sessions are ever the same.</p>
+      </article>
+      <article class="ncard">
+        <p class="ncard__n">03</p>
+        <h3>A clear path to your goals</h3>
+        <p>Step by step guidance to real, lasting results, with programs for every level, from beginners to pros.</p>
+      </article>
+    </div>
+
+    <div class="pics">
+      <figure class="pic">
+        <img src="../assets/img/creative-progress-not-perfection.jpg" width="720" height="720" alt="Coach-led training at Urbn Jungle Fitness" loading="lazy" decoding="async">
+        <h3><i>01</i>Progress, not perfection</h3>
+        <p>Coached by the experts, at your pace.</p>
+      </figure>
+      <figure class="pic">
+        <img src="../assets/img/creative-custom-workout-plan.jpg" width="720" height="720" alt="A custom workout plan at Urbn Jungle Fitness" loading="lazy" decoding="async">
+        <h3><i>02</i>Custom curated plans</h3>
+        <p>Workout plans backed by science.</p>
+      </figure>
+      <figure class="pic">
+        <img src="../assets/img/creative-world-class-standard.jpg" width="720" height="720" alt="Modern equipment at Urbn Jungle Fitness" loading="lazy" decoding="async">
+        <h3><i>03</i>World class standard</h3>
+        <p>Modern equipment, kept clean.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BAND ===================== -->
+<section class="band sect">
+  <div class="band__bg" aria-hidden="true"><img src="../assets/img/band-coaching.jpg" width="1400" height="778" alt="" loading="lazy" decoding="async"></div>
+  <div class="band__scrim" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Secure your 5 sessions today</h2>
+    <p>Five sessions, five dollars, and a room full of people who'll notice when you show up.</p>
+    <a class="btn btn--lg btn--caps" href="#order">Secure Your Spot Here</a>
+  </div>
+</section>
+
+<!-- ===================== REVIEWS ===================== -->
+<section class="revs sect">
+  <div class="wrap">
+    <div class="why__head">
+      <p class="eyebrow" style="justify-content:center">Member stories</p>
+      <h2 style="color:var(--white)">What is Urbn Jungle like?</h2>
+      <p class="quotes__sub">Rated <b>4.7 out of 5</b> on Google from 18 reviews</p>
+    </div>
+    <div class="revs__grid">
+      <figure class="rev">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <h3>Re-energized my training</h3>
+        <blockquote>My gym routine had become so boring and repetitive that I was losing motivation and skipping classes. But Urbn Jungle Fitness completely changed that! The small group training sessions are always different and led by fantastic trainers who keep me engaged.</blockquote>
+        <cite>Smithy Mansoura</cite>
+      </figure>
+      <figure class="rev">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <h3>Transformed my life</h3>
+        <blockquote>Joining this gym has been a 10/10 experience from day one. I was nervous about starting, but the first session was an incredible success that left me feeling challenged and strong.</blockquote>
+        <cite>Andrew Comrie</cite>
+      </figure>
+      <figure class="rev">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <h3>My second home</h3>
+        <blockquote>The workouts are a perfect blend of strength and cardio, so no two sessions are ever the same. I've never felt stronger, and the welcoming atmosphere makes me feel like part of a community.</blockquote>
+        <cite>Urbn Jungle Fitness Member</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq sect">
+  <div class="wrap faq__in">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>I'm a complete beginner. Is that OK?</summary>
+      <p>Yes. Urbn Jungle is a welcoming space where beginners can feel confident and supported. Come in ten minutes early on your first session and a coach will walk you through the floor.</p>
+    </details>
+    <details>
+      <summary>How long is each session?</summary>
+      <p>Every session runs for 50 minutes, from cardio and strength to core stability and boxing.</p>
+    </details>
+    <details>
+      <summary>Is there a lock-in contract?</summary>
+      <p>No. The intro offer is a one-time payment of $5 for 5 sessions, with no lock-in contract.</p>
+    </details>
+    <details>
+      <summary>Where are you and when are you open?</summary>
+      <p>2nd Floor, 753 Quirino Highway, San Bartolome, Novaliches, Quezon City, a short walk from SM City Novaliches. We're open 24 hours.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a href="../" aria-label="Urbn Jungle Fitness home"><img src="../assets/img/logo.png" width="464" height="161" alt="Urbn Jungle Fitness"></a>
+        <p>Fitness. Simplified. Training in Novaliches, Quezon City, coached properly, for every level.</p>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <p>2nd Floor, 753 Quirino Highway<br>San Bartolome, Novaliches<br>Quezon City 1116</p>
+        <p>Open 24 hours<br><a href="tel:+639171492910">0917 149 2910</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="mailto:urbnjunglefitness@gmail.com">urbnjunglefitness@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>Concept redesign by Justin Cartujano. Not affiliated with Urbn Jungle Fitness. No payment is taken on this page.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== MOBILE STICKY CTA ===================== -->
+<div class="stickybar" id="stickybar">
+  <span><b>Total due today: $5.00</b><small>5 sessions · one-time payment</small></span>
+  <a class="btn btn--sm" href="#order">Order Now</a>
+</div>
+
+<script src="../assets/js/checkout.js" defer></script>
+</body>
+</html>
