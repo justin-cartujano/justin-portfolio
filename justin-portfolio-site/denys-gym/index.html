@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Deny's Gym · Stockton's hardcore old-school gym (concept redesign)</title>
+<title>Deny's Gym, Stockton's hardcore old-school gym (concept redesign)</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Concept redesign of Deny's Gym, Bishopton Lane, Stockton-on-Tees: free weights, machines, cardio and 1-2-1 training with Deny, a Mr British Isles winner.">
 <link href="fonts/fonts.css" rel="stylesheet">
@@ -26,7 +26,6 @@
 
   /* type */
   .kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
-  .kicker::before{content:"";width:34px;height:2px;background:var(--red)}
   h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
   h2{font-size:clamp(2.4rem,5.2vw,4.4rem)}
   h2 em,h1 em{font-style:normal;color:var(--red)}
@@ -35,7 +34,6 @@
   .head{margin-bottom:56px}
   .head.center{text-align:center}
   .head.center .intro{margin-left:auto;margin-right:auto}
-  .head.center .kicker::after{content:"";width:34px;height:2px;background:var(--red)}
 
   /* buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;font-weight:700;font-size:15px;letter-spacing:.03em;text-transform:uppercase;border:0;cursor:pointer;font-family:var(--body);transition:transform .2s,background .2s,border-color .2s}
@@ -70,7 +68,6 @@
   .photo .frame{position:relative;aspect-ratio:417/632;overflow:hidden;background:#222}
   .photo .frame img{width:100%;height:100%;object-fit:cover}
   .photo .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,13,12,.9))}
-  .photo .red-block{position:absolute;right:-22px;bottom:-22px;width:62%;height:48%;background:var(--red);z-index:-1}
   .photo figcaption{position:absolute;left:22px;right:22px;bottom:20px;z-index:2}
   .photo figcaption small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
   .photo figcaption strong{font-family:var(--display);font-weight:400;font-size:26px;text-transform:uppercase;line-height:1.05}
@@ -88,14 +85,14 @@
   /* why switch */
   .why-photo{position:relative;aspect-ratio:21/8;overflow:hidden;margin-bottom:16px;background:#222}
   .why-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-  .why-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,13,12,.55),transparent 60%);border-left:4px solid var(--red)}
+  .why-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,13,12,.55),transparent 60%)}
   .offer-photo{position:relative;margin-top:40px;aspect-ratio:4/5;max-width:420px;overflow:hidden;background:#222}
   .offer-photo img{width:100%;height:100%;object-fit:cover}
   .offer-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(21,20,18,.8))}
   .compare{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
   .compare .col{padding:38px 36px}
   .compare .col.them{background:var(--bg-2);color:var(--muted)}
-  .compare .col.us{background:var(--bg-3);border-left:3px solid var(--red)}
+  .compare .col.us{background:var(--bg-3);border-left:1px solid var(--line)}
   .compare h3{margin-bottom:24px;font-size:24px}
   .compare .them h3{color:var(--dim)}
   .compare ul{list-style:none;display:grid;gap:18px}
@@ -106,7 +103,7 @@
   /* offer stack */
   .offer{background:var(--bg-2)}
   .offer-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-  .offer-name{display:inline-block;background:var(--red);color:#fff;font-family:var(--display);font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;margin-bottom:22px}
+  .offer-name{display:block;color:var(--red);font-family:var(--display);font-size:18px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
   .stack{list-style:none;border:1px solid var(--line)}
   .stack li{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:24px 26px;border-top:1px solid var(--line);background:var(--bg)}
   .stack li:first-child{border-top:none}
@@ -136,7 +133,8 @@
   .gallery figure{position:relative;overflow:hidden;background:#222}
   .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
   .gallery figure:hover img{transform:scale(1.04)}
-  .gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(14,13,12,.8);font-size:13px;font-weight:600;padding:6px 11px}
+  .gallery figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(14,13,12,.75));pointer-events:none}
+  .gallery figcaption{position:absolute;left:16px;bottom:13px;z-index:1;font-size:14px;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.6)}
   .g-a{grid-column:span 2;grid-row:span 2}
   .g-b{grid-column:span 2}
   .features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
@@ -148,7 +146,6 @@
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
   .plan{border:1px solid var(--line);background:var(--bg);padding:32px 30px;display:flex;flex-direction:column}
   .plan.main{border:2px solid var(--red);background:var(--bg-3);position:relative}
-  .plan .badge{position:absolute;top:-13px;left:28px;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px}
   .plan small{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
   .plan .price{font-family:var(--display);font-size:64px;line-height:1;margin:14px 0 4px}
   .plan .price span{font-size:20px;font-family:var(--body);font-weight:600;color:var(--muted);letter-spacing:0;text-transform:none}
@@ -165,7 +162,6 @@
   .guarantee{padding:90px 0}
   .g-card{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;border:1px solid var(--line);padding:52px 56px;position:relative;overflow:hidden}
   .seal{width:170px;height:170px;border-radius:50%;border:3px solid var(--red);display:grid;place-items:center;text-align:center;font-family:var(--display);text-transform:uppercase;line-height:1;position:relative}
-  .seal::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(214,39,24,.6)}
   .seal b{display:block;font-size:44px;font-weight:400;color:var(--red)}
   .seal span{font-size:15px;letter-spacing:.08em}
   .g-card blockquote{font-family:var(--display);font-size:clamp(1.8rem,3.4vw,2.9rem);text-transform:uppercase;line-height:1.05}
@@ -256,7 +252,7 @@
     .proof-in strong{font-size:21px}
     .compare{grid-template-columns:1fr}
     .compare .col{padding:30px 24px}
-    .compare .col.us{border-left:none;border-top:3px solid var(--red)}
+    .compare .col.us{border-left:none;border-top:1px solid var(--line)}
     .stack li{grid-template-columns:40px 1fr;padding:22px 20px}
     .stack-foot{padding:22px 20px}
     .deny-photos{grid-template-columns:1fr 1fr}
@@ -270,8 +266,13 @@
     .find-card{padding:28px 22px}
     .seal{width:140px;height:140px}
     .seal b{font-size:36px}
-    .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,13,12,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
-    .mbar .btn{padding:14px 10px;font-size:14px}
+    .mbar{display:grid;grid-template-columns:auto 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,13,12,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+    .mbar .btn{padding:14px 12px;font-size:13px}
+    .mbar .btn-line{padding:14px 18px}
+  }
+  @media (max-width:360px){
+    .mbar .btn{font-size:11.5px;letter-spacing:.01em;padding:14px 8px}
+    .mbar .btn-line{padding:14px 14px}
   }
 </style>
 </head>
@@ -294,7 +295,7 @@
   <span class="bg-word" aria-hidden="true">Iron</span>
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker">Bishopton Lane · Stockton-on-Tees</p>
+      <p class="kicker">Bishopton Lane, Stockton-on-Tees</p>
       <h1>Train 1-2-1 with a <em>Mr British Isles</em> winner</h1>
       <p class="lead">Deny's is Stockton's hardcore old-school gym. Free weights, machines, cardio and <strong>personal training from Deny himself</strong>, with advice on food, diet and supplements. Everything you need under one roof, from <strong>£5 a week</strong>.</p>
       <div class="ctas">
@@ -304,9 +305,8 @@
       <p class="perk"><span class="tick">✓</span>Coming from another gym? No joining fee.</p>
     </div>
     <figure class="photo">
-      <div class="red-block"></div>
       <div class="frame"><img class="bw" src="img/deny-pose.jpg" alt="Deny on stage in a bodybuilding pose"></div>
-      <figcaption><small>The man himself</small><strong>Deny · 11 stone lightweight champion</strong></figcaption>
+      <figcaption><small>The man himself</small><strong>Deny, 11 stone lightweight champion</strong></figcaption>
     </figure>
   </div>
 </header>
@@ -361,7 +361,7 @@
       <h2>Everything you need <em>under one roof</em></h2>
       <p class="intro">Moving from another gym? Bring your training to Deny's and skip the joining fee. Here's what your membership puts behind you.</p>
       <div class="ctas" style="margin-top:32px">
-        <a href="#join" class="btn btn-red">Claim the switch</a>
+        <a href="#join" class="btn btn-red">Switch with no joining fee</a>
         <a href="#prices" class="btn btn-line">See prices</a>
       </div>
       <figure class="offer-photo"><img class="bw" src="img/stock-dumbbell-rack.jpg" alt="A rack of heavy dumbbells" loading="lazy"></figure>
@@ -376,7 +376,7 @@
       </ol>
       <div class="stack-foot">
         <div><strong>From £5 a week</strong><small>Off-peak, pay weekly. Anytime from £10 a week.</small></div>
-        <a href="#join" class="btn">Claim it</a>
+        <a href="#join" class="btn">Switch with no joining fee</a>
       </div>
     </div>
   </div>
@@ -402,7 +402,7 @@
         <li><b>NABBA Mr Universe</b><span>50th anniversary show, 1998</span></li>
       </ul>
       <div class="ctas" style="margin-top:32px">
-        <a href="#join" class="btn btn-red">Train with Deny</a>
+        <a href="#join" class="btn btn-red">Switch with no joining fee</a>
       </div>
     </div>
   </div>
@@ -446,27 +446,26 @@
       <div class="plan">
         <small>Off-peak</small>
         <div class="price">£19.99<span> /month</span></div>
-        <p class="per">Direct debit · train 9am–4pm</p>
+        <p class="per">Direct debit, train 9am–4pm</p>
         <ul><li>Full gym floor</li><li>Ask about 1-2-1 with Deny</li><li>Diet and supplement advice</li></ul>
         <p class="alt">Or pay weekly: <b>£6 a week</b>, cash</p>
-        <a href="#join" class="btn btn-line" style="margin-top:24px">Choose off-peak</a>
+        <a href="#join" class="btn btn-line" style="margin-top:24px">Switch with no joining fee</a>
       </div>
       <div class="plan main">
-        <span class="badge">Train any time</span>
         <small>Anytime</small>
         <div class="price">£25<span> /month</span></div>
-        <p class="per">Direct debit · any time we're open</p>
+        <p class="per">Direct debit, any time we're open</p>
         <ul><li>Full gym floor, any time</li><li>Ask about 1-2-1 with Deny</li><li>Diet and supplement advice</li><li>No joining fee if you're switching gyms</li></ul>
         <p class="alt">Or pay weekly: <b>£10 a week</b>, cash</p>
-        <a href="#join" class="btn btn-red" style="margin-top:24px">Choose anytime</a>
+        <a href="#join" class="btn btn-red" style="margin-top:24px">Switch with no joining fee</a>
       </div>
       <div class="plan">
         <small>OAPs</small>
         <div class="price">£5<span> /week</span></div>
-        <p class="per">Cash weekly · train 9am–4pm</p>
+        <p class="per">Cash weekly, train 9am–4pm</p>
         <ul><li>Full gym floor</li><li>Ask about 1-2-1 with Deny</li><li>Diet and supplement advice</li></ul>
         <p class="alt">Our lowest price, for pensioners</p>
-        <a href="#join" class="btn btn-line" style="margin-top:24px">Choose OAP</a>
+        <a href="#join" class="btn btn-line" style="margin-top:24px">Switch with no joining fee</a>
       </div>
     </div>
     <p class="price-note">Prices as published on the gym's current website. Call 01642 606660 to confirm before you join.</p>
@@ -509,7 +508,7 @@
           <select id="f-plan" name="plan"><option>Anytime membership</option><option>Off-peak membership</option><option>OAP membership</option><option>1-2-1 training with Deny</option></select>
         </div>
         <label class="check"><input type="checkbox" name="switching" checked>I'm coming from another gym (no joining fee)</label>
-        <button class="btn btn-red" type="submit">Call me back</button>
+        <button class="btn btn-red" type="submit">Switch with no joining fee</button>
         <p class="small">Rather talk now? <a href="tel:01642606660">Call 01642 606660</a></p>
       </form>
       <div class="thanks"><span class="tick">✓</span><h3>Got it</h3><p style="color:var(--muted);margin-top:8px">Thanks. This is a concept demo, so nothing was sent. On the live site, the gym would call you back.</p></div>
@@ -580,7 +579,7 @@
 
 <div class="mbar">
   <a href="tel:01642606660" class="btn btn-line">Call</a>
-  <a href="#join" class="btn btn-red">Switch for £0</a>
+  <a href="#join" class="btn btn-red">Switch with no joining fee</a>
 </div>
 
 </body>
