@@ -449,6 +449,14 @@
          data-id must match a key in that data. data-cat = the type of work, which controls the filter:
          "landing", "website" or "ads". The badge on the thumbnail (e.g. Concept) is separate. -->
     <div class="work-grid" id="work-grid">
+      <article class="work-card reveal" data-id="f45rogers" data-cat="landing" tabindex="0">
+        <div class="work-thumb"><img src="assets/img/f45-rogers-cover.jpg?v=1" alt="F45 Rogers opt-in, checkout and thank-you funnel"><span class="badge">Concept</span><span class="go">↗</span></div>
+        <div class="work-info">
+          <h3>F45 Rogers - 5 Classes for $25 Funnel</h3>
+          <div class="tags"><span class="tag">Landing Page</span><span class="tag">Checkout</span><span class="tag">Concept</span></div>
+        </div>
+      </article>
+
       <article class="work-card reveal" data-id="fs8" data-cat="landing" tabindex="0">
         <div class="work-thumb"><img src="assets/img/fs8-cover.jpg?v=2" alt="FS8 Fort Lauderdale opt-in, checkout and thank-you funnel"><span class="badge">Concept</span><span class="go">↗</span></div>
         <div class="work-info">
@@ -645,6 +653,15 @@
      gallery / thumb: use a gradient class ('g0'..'g5') OR an image path like
      {img:'shots/hero.png'} to show a real screenshot. */
   var PROJECTS = {
+    f45rogers:{
+      title:'F45 Rogers', category:'Concept', thumb:{img:'assets/img/f45-rogers-cover.jpg?v=1'},
+      tags:['Landing Page','Checkout','Concept'],
+      desc:'A concept funnel for F45 Rogers in Rogers, Arkansas, built around the studio\'s intro offer: 5 Classes for $25. An opt-in page, a payment page and a thank-you page in F45 Training\'s brand, taking a new member from first click to booking their first class in the F45 app.',
+      service:'Opt-in, Checkout and Thank-You Page Design', timeline:'1 Day', tools:['Claude','HTML/CSS','GHL'],
+      live:'https://justincartujano.pages.dev/f45-rogers/',
+      note:'A self-directed build, not client work. It follows the same funnel structure as my FS8 concept, restyled to F45\'s identity: navy and white carry the page, F45 Red is kept for the buttons and stars, and headlines run in condensed caps. The opt-in page stacks the offer (5 classes, certified personal trainers, F45TV, was $125 at the drop-in rate, now $25), shows the three class types and the Series Programming method, and puts the studio\'s real trainers front and centre, with photos from the studio\'s own page and Instagram all the way down. Details carry to the payment page with the order breakdown beside the card form, and the thank-you page greets the member by name and walks them through the app. Every offer fact and price comes from the studio\'s page. Works down to 320px, with sticky call-to-action bars on mobile. The checkout is a demo: no payment is taken and card details are never read or sent.',
+      gallery:[{img:'assets/img/f45-rogers-cover.jpg?v=1'},{img:'assets/img/f45-rogers-shot-1.jpg?v=1'},{img:'assets/img/f45-rogers-shot-2.jpg?v=1'},{img:'assets/img/f45-rogers-shot-3.jpg?v=1'},{img:'assets/img/f45-rogers-shot-4.jpg?v=1'},{img:'assets/img/f45-rogers-shot-5.jpg?v=1'},{img:'assets/img/f45-rogers-shot-6.jpg?v=1'},{img:'assets/img/f45-rogers-shot-7.jpg?v=1'},{img:'assets/img/f45-rogers-shot-8.jpg?v=1'}]
+    },
     fs8:{
       title:'FS8 Fort Lauderdale', category:'Concept', thumb:{img:'assets/img/fs8-cover.jpg?v=2'},
       tags:['Landing Page','Checkout','Concept'],
